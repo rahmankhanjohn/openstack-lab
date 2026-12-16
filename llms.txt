@@ -11,13 +11,14 @@ Provides scripts for a six-week OpenStack learning path:
 
 ## Key files
 
-- test_lab_status.py: status checker (Python, argparse)
+- lab-status.py: status checker (Python, argparse)
+- test_lab_status.py: tests for the status checker
 - install-devstack.sh: DevStack installation script
 - install-kolla.sh: Kolla-Ansible installation script
 
 ## CLI usage
 
-    python test_lab_status.py [--json]
+    python lab-status.py [--json]
 
 ## Design patterns
 
@@ -28,4 +29,4 @@ Provides scripts for a six-week OpenStack learning path:
 ## Related
 
 - Article 19: "OpenStack Without a Training Budget"
-- XERJ Corpus Hub: not yet selected
+- XERJ Corpus Hub: corpus live on the hub, whole repository at a pinned commit, agreed 2026-10-30
